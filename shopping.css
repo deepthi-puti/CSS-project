@@ -1,0 +1,136 @@
+*{
+    margin: 0%; 
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+    border: 2px solid black;
+    /* width: 100%; */
+    /* height: 1500vh; */
+    padding: 10px;
+    display: grid;
+    grid-template-areas: 
+    "header header header header"
+    "bk-image bk-image bk-image bk-image"
+    "pr1 pr2 pr3 pr4"
+    "pr5 pr6 pr7 pr8"
+    "subscribe subscribe subscribe subscribe"
+    "form form form form"
+    "footer footer footer footer"
+    ;
+    grid-template-rows: 60px;
+
+}
+div{
+    border: 2px solid;
+    /* height: 50%; */
+}
+.div1{
+    grid-area: header;
+
+}
+.div2{
+    grid-area: bk-image;
+    /* text-align: center; */
+    /* font-size: 50px; */
+    color: aliceblue;
+    line-height: 100px;
+    font-family: Montserrat, sans-serif;
+    height: 900px;
+    background-position: -0px 0px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://www.w3schools.com/w3images/jeans.jpg);
+}
+.inner-div2{
+    width: 40%;
+    margin: 200px 80px;
+    
+    /* height: 150px; */
+}
+.button1{
+    background-color: black;
+    color: aliceblue;
+    font-size: larger;
+    height: 50px;
+    width: 160px;
+}
+.div3{
+    grid-area: pr1;
+    height: 40vh;
+}
+.img1{
+    height: 40vh;
+}
+.div4{
+    grid-area: pr2;
+}
+.div5{
+    grid-area: pr3;
+}
+.div6{
+    grid-area: pr4;
+}
+.div7{
+    grid-area: pr5;
+}
+.div8{
+    grid-area: pr6;
+}
+.div9{
+    grid-area: pr7;
+}
+.div10{
+    grid-area: pr8;
+}
+.div11{
+    grid-area: subscribe;
+    height: 45vh;
+    background-color: black;
+    color: aliceblue;
+    font-size: larger;
+    line-height: 70px;
+    padding: 20px;
+}
+.div12{
+    grid-area: form;
+}
+.div13{
+    grid-area: footer;
+}
+  .icon-con{ 
+    /* justify-content: space-between; */
+    /* justify-self: center; */
+    display: flex;
+    align-content: center;
+    gap: 20px;
+    width: 120px;
+    
+    color: black;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    font-size: 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 40px;
+    /* padding: 10px; */
+    
+} 
+ion-icon{
+    color: black;
+}
+.price{
+    font-size: larger;
+    line-height: 25px;
+    padding: 10px;
+}
+.button2{
+    height: 5vh;
+     width: 10vw;
+     background-color:#F44336;
+     color: aliceblue;
+     font-size: large;
+}
